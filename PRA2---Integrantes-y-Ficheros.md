@@ -13,5 +13,6 @@ Ficheros para la entrega:
 * TipologiadeDatos_PRA2_Entrega.pdf : Fichero pdf con las respuestas a las preguntas planteadas .
 * TipologiadeDatos_PRA2_Entrega.Rmd : Fichero con el codigo en R , para la realizacion de la práctica.
 * pra2_clean.csv  : Fichero resultante de la limpieza de datos 
-* houses_train : Fochero de datos train del juego de datos original de Kagle
-* houses_test : Fichero de test original del juego de datos de Kaggle.
+* pra2_td.csv :     Fichero resultante de la limpieza de datos.
+* train_house.csv : Fichero de datos train del juego de datos original de Kagle
+* test_house.csv : Fichero de test original del juego de datos de Kaggle.
